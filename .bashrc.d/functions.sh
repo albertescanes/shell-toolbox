@@ -6,8 +6,7 @@ fastfetch() {
 }
 
 genuser() {
-    LC_ALL=C tr -dc 'a-z0-9' < /dev/urandom | head -c 16
-    echo
+    LC_ALL=C tr -dc 'a-z0-9' < /dev/urandom | head -c 16; echo
 }
 
 spotdl-download() {
