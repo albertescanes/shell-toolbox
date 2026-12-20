@@ -1,3 +1,7 @@
+genuser() {
+    LC_ALL=C tr -dc 'a-z0-9' < /dev/urandom | head -c 16; echo
+}
+
 spotdl-download() {
   podman run --rm -it \
     -v "$(pwd)":/music \
