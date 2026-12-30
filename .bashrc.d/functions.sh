@@ -1,10 +1,3 @@
-fastfetch() {
-    command fastfetch \
-        -l steamos \
-        --structure-disabled os:packages:shell \
-        "$@"
-}
-
 genuser() {
     LC_ALL=C tr -dc 'a-z0-9' < /dev/urandom | head -c 16; echo
 }
